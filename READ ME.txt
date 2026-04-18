@@ -1,0 +1,98 @@
+# High Voltage DC-DC Converter Design (LM3478 Based)
+
+## 🔹 Overview
+
+This project presents a high-voltage DC-DC boost converter designed using the LM3478 switching regulator. The circuit converts a low input voltage (12V DC) into a high voltage output (~150V DC) suitable for applications requiring elevated voltage levels.
+
+---
+
+## 🔹 Objective
+
+To design a stable and efficient boost converter capable of generating high voltage from a low-voltage DC source while maintaining control over output regulation and ripple.
+
+---
+
+## 🔹 Key Components
+
+* LM3478 Boost Converter Controller
+* IRF720 MOSFET (Switching element)
+* Inductors (Energy storage and transfer)
+* High-voltage capacitors (Output filtering)
+* Fast diode (Rectification)
+
+---
+
+## 🔹 Features
+
+* 12V DC input
+* High voltage output (~150V DC)
+* Boost topology using external MOSFET
+* Feedback-based voltage regulation
+* Output filtering for ripple reduction
+
+---
+
+## 🔹 Working Principle
+
+* The LM3478 controls the switching of the MOSFET
+* Energy is stored in the inductor during ON time
+* During OFF time, energy is transferred to the output
+* The diode rectifies and charges the output capacitor
+* Feedback network maintains stable output voltage
+
+---
+
+## 🔹 Schematic
+
+![High Voltage Schematic](Images/hv_schematic.png)
+
+---
+
+## 🔹 Design Considerations
+
+* Proper selection of inductor for energy transfer
+* High-voltage rated capacitors for safety
+* Feedback resistor network for voltage control
+* Switching frequency and efficiency optimization
+* Grounding and layout to reduce noise
+
+---
+
+## 🔹 Applications
+
+* Medical equipment (controlled high-voltage circuits)
+* Industrial power supplies
+* Sensor biasing circuits
+* High-voltage test systems
+
+---
+
+## 🔹 Learning Outcomes
+
+* DC-DC boost converter design
+* Switching regulator operation
+* High-voltage safety considerations
+* Feedback control systems
+
+---
+
+## 🔹 Future Improvements
+
+* Add over-voltage and over-current protection
+* Improve EMI/EMC performance
+* Thermal analysis and optimization
+* Closed-loop stability analysis
+
+---
+
+## 🔹 Tools Used
+
+* Altium Designer (Schematic Design)
+* LTspice (Simulation & Analysis)
+
+---
+
+## 🔹 Author
+
+Mahalakshmi
+Embedded Hardware Engineer
